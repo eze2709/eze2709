@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="248" viewBox="0 0 840 248" fill="none">
+<style>
+  .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .card { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1; }
+
+  @keyframes cardFade {
+    0%, 5% { opacity: 0.18; transform: translateY(4px); }
+    18%, 82% { opacity: 1; transform: translateY(0); }
+    94%, 100% { opacity: 0.18; transform: translateY(4px); }
+  }
+  .proj { animation: cardFade 10s ease-in-out infinite; }
+    
+</style>
+<rect x="0.5" y="0.5" width="839" height="247" rx="12" class="card"/>
+<rect x="24" y="20" width="10" height="10" rx="2" fill="#dc2626"/>
+<text x="42" y="30" class="mono" font-size="13" font-weight="700" fill="#0f172a">projects</text>
+<text x="118" y="30" class="mono" font-size="12" fill="#475569">gh repo list --pinned</text>
+<g class="proj" style="animation-delay:0.0s">
+  <rect x="24" y="52" width="388" height="84" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <rect x="38" y="68" width="10" height="12" rx="2" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="56" y="78" class="mono" font-size="12.5" font-weight="700" fill="#dc2626">curso-laravel</text>
+  <rect x="354" y="66" width="44" height="16" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="376" y="77" text-anchor="middle" class="mono" font-size="9.5" fill="#475569">Public</text>
+  <text x="38" y="100" class="sans" font-size="11.5" fill="#475569">Laravel &amp; PHP backend practice with relational data...</text>
+  <circle cx="43" cy="120" r="4" fill="#dc2626"/>
+  <text x="53" y="124" class="mono" font-size="10.5" fill="#0f172a">PHP</text>
+  <text x="396" y="124" text-anchor="end" class="mono" font-size="10.5" fill="#475569">★ 0</text>
+</g>
+<g class="proj" style="animation-delay:0.18s">
+  <rect x="428" y="52" width="388" height="84" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <rect x="442" y="68" width="10" height="12" rx="2" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="460" y="78" class="mono" font-size="12.5" font-weight="700" fill="#dc2626">frontend-eventosweb</text>
+  <rect x="758" y="66" width="44" height="16" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="780" y="77" text-anchor="middle" class="mono" font-size="9.5" fill="#475569">Public</text>
+  <text x="442" y="100" class="sans" font-size="11.5" fill="#475569">Frontend client for eventosweb in Angular &amp; TypeScr...</text>
+  <circle cx="447" cy="120" r="4" fill="#dc2626"/>
+  <text x="457" y="124" class="mono" font-size="10.5" fill="#0f172a">TypeScript</text>
+  <text x="800" y="124" text-anchor="end" class="mono" font-size="10.5" fill="#475569">★ 0</text>
+</g>
+<g class="proj" style="animation-delay:0.36s">
+  <rect x="24" y="150" width="388" height="84" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <rect x="38" y="166" width="10" height="12" rx="2" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="56" y="176" class="mono" font-size="12.5" font-weight="700" fill="#dc2626">backend-eventosweb</text>
+  <rect x="354" y="164" width="44" height="16" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="376" y="175" text-anchor="middle" class="mono" font-size="9.5" fill="#475569">Public</text>
+  <text x="38" y="198" class="sans" font-size="11.5" fill="#475569">Backend API &amp; event management system in PHP / Lara...</text>
+  <circle cx="43" cy="218" r="4" fill="#dc2626"/>
+  <text x="53" y="222" class="mono" font-size="10.5" fill="#0f172a">Blade</text>
+  <text x="396" y="222" text-anchor="end" class="mono" font-size="10.5" fill="#475569">★ 0</text>
+</g>
+<g class="proj" style="animation-delay:0.54s">
+  <rect x="428" y="150" width="388" height="84" rx="8" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <rect x="442" y="166" width="10" height="12" rx="2" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="460" y="176" class="mono" font-size="12.5" font-weight="700" fill="#dc2626">patrimonio.github.io</text>
+  <rect x="758" y="164" width="44" height="16" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="780" y="175" text-anchor="middle" class="mono" font-size="9.5" fill="#475569">Public</text>
+  <text x="442" y="198" class="sans" font-size="11.5" fill="#475569">Web &amp; software development repository.</text>
+  <circle cx="447" cy="218" r="4" fill="#dc2626"/>
+  <text x="457" y="222" class="mono" font-size="10.5" fill="#0f172a">Code</text>
+  <text x="800" y="222" text-anchor="end" class="mono" font-size="10.5" fill="#475569">★ 0</text>
+</g>
+</svg>

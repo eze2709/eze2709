@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" fill="none">
+<style>
+  .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .card { fill: #0a0a0a; stroke: #222222; stroke-width: 1; }
+
+  @keyframes rowIn {
+    0%, 5% { opacity: 0; transform: translateX(-8px); }
+    16%, 80% { opacity: 1; transform: translateX(0); }
+    92%, 100% { opacity: 0; transform: translateX(-8px); }
+  }
+  .row { animation: rowIn 10s ease-in-out infinite; }
+    
+</style>
+<rect x="0.5" y="0.5" width="839" height="259" rx="12" class="card"/>
+<rect x="24" y="20" width="10" height="10" rx="2" fill="#ff2b2b"/>
+<text x="42" y="30" class="mono" font-size="13" font-weight="700" fill="#f3f4f6">about</text>
+<text x="94" y="30" class="mono" font-size="12" fill="#8b949e">git log --graph</text>
+<line x1="34" y1="62" x2="34" y2="232" stroke="#d92626" stroke-width="2" opacity="0.7"/>
+<path d="M 34 95 C 48 95, 48 128, 34 128" stroke="#ff2b2b" stroke-width="1.8" fill="none" opacity="0.55"/>
+<g class="row" style="animation-delay:0.0s">
+<circle cx="34" cy="62" r="4.5" fill="#ff2b2b" stroke="#0a0a0a" stroke-width="2"/>
+<text x="52" y="66" class="mono" font-size="12" font-weight="700" fill="#ff2b2b">f4a9c21</text>
+<text x="112" y="66" class="mono" font-size="11.5" font-weight="700" fill="#f3f4f6">(HEAD -&gt; main)</text>
+<text x="216" y="66" class="sans" font-size="12.5" fill="#f3f4f6">Building web, GIS &amp; data products with Vibe Coding (AI-assisted dev)</text>
+<text x="816" y="66" text-anchor="end" class="mono" font-size="11" fill="#8b949e">Now</text>
+</g>
+<g class="row" style="animation-delay:0.22s">
+<circle cx="34" cy="95" r="4.5" fill="#ff2b2b" stroke="#0a0a0a" stroke-width="2"/>
+<text x="52" y="99" class="mono" font-size="12" font-weight="700" fill="#ff2b2b">d83e104</text>
+<text x="116" y="99" class="sans" font-size="12.5" fill="#f3f4f6">GIS Developer: spatial analysis, maps &amp; geoprocessing in QGIS &amp; PostGIS</text>
+<text x="816" y="99" text-anchor="end" class="mono" font-size="11" fill="#8b949e">GIS / QGIS</text>
+</g>
+<g class="row" style="animation-delay:0.44s">
+<circle cx="34" cy="128" r="4.5" fill="#ff2b2b" stroke="#0a0a0a" stroke-width="2"/>
+<text x="52" y="132" class="mono" font-size="12" font-weight="700" fill="#ff2b2b">b72c490</text>
+<text x="116" y="132" class="sans" font-size="12.5" fill="#f3f4f6">Data Analyst: ETL pipelines, queries &amp; insights with PostgreSQL &amp; MySQL</text>
+<text x="816" y="132" text-anchor="end" class="mono" font-size="11" fill="#8b949e">Data</text>
+</g>
+<g class="row" style="animation-delay:0.66s">
+<circle cx="34" cy="161" r="4.5" fill="#ff2b2b" stroke="#0a0a0a" stroke-width="2"/>
+<text x="52" y="165" class="mono" font-size="12" font-weight="700" fill="#ff2b2b">91a5e33</text>
+<text x="116" y="165" class="sans" font-size="12.5" fill="#f3f4f6">Frontend architecture &amp; SPAs with Angular, TypeScript &amp; JavaScript</text>
+<text x="816" y="165" text-anchor="end" class="mono" font-size="11" fill="#8b949e">Frontend</text>
+</g>
+<g class="row" style="animation-delay:0.88s">
+<circle cx="34" cy="194" r="4.5" fill="#ff2b2b" stroke="#0a0a0a" stroke-width="2"/>
+<text x="52" y="198" class="mono" font-size="12" font-weight="700" fill="#ff2b2b">64f0b12</text>
+<text x="116" y="198" class="sans" font-size="12.5" fill="#f3f4f6">Backend APIs &amp; web systems with PHP, Laravel &amp; relational databases</text>
+<text x="816" y="198" text-anchor="end" class="mono" font-size="11" fill="#8b949e">Backend</text>
+</g>
+<g class="row" style="animation-delay:1.1s">
+<circle cx="34" cy="227" r="4.5" fill="#ff2b2b" stroke="#0a0a0a" stroke-width="2"/>
+<text x="52" y="231" class="mono" font-size="12" font-weight="700" fill="#ff2b2b">2019e05</text>
+<text x="116" y="231" class="sans" font-size="12.5" fill="#f3f4f6">git init: Gonzalo Ezequiel Britez — Software, GIS &amp; Data</text>
+<text x="816" y="231" text-anchor="end" class="mono" font-size="11" fill="#8b949e">2019</text>
+</g>
+</svg>
