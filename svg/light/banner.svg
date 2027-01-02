@@ -59,7 +59,7 @@
 <rect x="75.0" y="37.0" width="7" height="7" rx="1.5" fill="#f87171" class="sq" style="animation-delay:0.42s"/>
 <rect x="83.5" y="37.0" width="7" height="7" rx="1.5" fill="#f87171" class="sq" style="animation-delay:0.31s"/>
 <rect x="92.0" y="37.0" width="7" height="7" rx="1.5" fill="#f87171" class="sq" style="animation-delay:0.56s"/>
-<rect x="100.5" y="37.0" width="7" height="7" rx="1.5" fill="#f87171" class="sq" style="animation-delay:0.41s"/>
+<rect x="100.5" y="37.0" width="7" height="7" rx="1.5" fill="#ef4444" class="sq" style="animation-delay:0.41s"/>
 <rect x="109.0" y="37.0" width="7" height="7" rx="1.5" fill="#ef4444" class="sq" style="animation-delay:0.46s"/>
 <rect x="117.5" y="37.0" width="7" height="7" rx="1.5" fill="#ef4444" class="sq" style="animation-delay:0.48s"/>
 <rect x="126.0" y="37.0" width="7" height="7" rx="1.5" fill="#ef4444" class="sq" style="animation-delay:0.59s"/>
@@ -716,7 +716,7 @@
 <rect x="117.5" y="241.0" width="7" height="7" rx="1.5" fill="#fecaca" class="sq" style="animation-delay:1.2s"/>
 <rect x="126.0" y="241.0" width="7" height="7" rx="1.5" fill="#fecaca" class="sq" style="animation-delay:1.23s"/>
 <rect x="134.5" y="241.0" width="7" height="7" rx="1.5" fill="#fecaca" class="sq" style="animation-delay:1.14s"/>
-<rect x="143.0" y="241.0" width="7" height="7" rx="1.5" fill="#fecaca" class="sq" style="animation-delay:1.28s"/>
+<rect x="143.0" y="241.0" width="7" height="7" rx="1.5" fill="#f87171" class="sq" style="animation-delay:1.28s"/>
 <rect x="151.5" y="241.0" width="7" height="7" rx="1.5" fill="#fecaca" class="sq" style="animation-delay:1.36s"/>
 <rect x="160.0" y="241.0" width="7" height="7" rx="1.5" fill="#fecaca" class="sq" style="animation-delay:1.24s"/>
 <rect x="168.5" y="241.0" width="7" height="7" rx="1.5" fill="#fecaca" class="sq" style="animation-delay:1.26s"/>
